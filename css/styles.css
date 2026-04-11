@@ -447,6 +447,9 @@ img {
   letter-spacing: 0.02em;
 }
 
+.footer-social-box {
+}
+
 .footer-social-title {
   font-weight: 500;
   font-size: 16px;
@@ -487,7 +490,7 @@ img {
 
 .footer-container {
   display: flex;
-  align-items: baseline;
+  align-items: baseline; /* блоки вирівняні по лінії тексту */
 }
 
 .footer-logo-box {
@@ -496,7 +499,7 @@ img {
 
 /* Контейнер для всього блоку підписки */
 .footer-subscribe-wrapper {
-  margin-left: 80px; /* Відступ від іконок соцмереж  */
+  margin-left: auto; /* автоматично виштовхне блок підписки максимально вправо */
 }
 
 /* Текст "Subscribe" */
@@ -798,4 +801,16 @@ img {
   background-color: #404bbf;
   border: none;
   fill: #f4f4fd; /* галочка біла */
+}
+
+.modal-check-text {
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: #8e8f99;
+}
+
+.privacy-link {
+  color: #4d5ae5;
+  text-decoration: underline;
 }
