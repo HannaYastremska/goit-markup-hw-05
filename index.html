@@ -57,7 +57,9 @@
       <section class="hero">
         <div class="container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
-          <button class="button" type="button" data-modal-open>Order Service</button>
+          <button class="button" type="button" data-modal-open>
+            Order Service
+          </button>
         </div>
       </section>
 
@@ -583,15 +585,17 @@
                 <use href="./images/icons.svg#icon-send"></use>
               </svg>
             </button>
-            </div>
+          </form>
+        </div>
+        <!--закриває subscribe-wrapper -->
       </div>
+      <!-- закриває footer-container -->
     </footer>
-    
-    <div class="backdrop is-open" data-modal>
-      
+
+    <div class="backdrop" data-modal>
       <!-- модальне вікно -->
       <div class="modal">
-                <!-- Кнопка закриття -->
+        <!-- Кнопка закриття -->
         <button type="button" class="modal-close-btn" data-modal-close>
           <svg class="modal-close-icon" width="8" height="8">
             <use href="./images/icons.svg#icon-close"></use>
@@ -650,39 +654,39 @@
               </svg>
             </div>
           </div>
-        
-        <div class="modal-field-comment">
-          <label for="user-comment" class="modal-label">Comment</label>
-          <textarea
-            name="user-comment"
-            id="user-comment"
-            class="modal-textarea"
-            placeholder="Text input"
-          ></textarea>
-        </div>
-        <div class="modal-check-container">
-          <input
-            type="checkbox"
-            id="user-privacy"
-            name="user-privacy"
-            value="true"
-            class="modal-check visually-hidden"
-          />
-          <label for="user-privacy" class="modal-check-text">
-            <span class="custom-checkbox">
-              <svg class="custom-check-icon" width="10" height="8">
-                <use href="./images/icons.svg#icon-check"></use>
-              </svg>
-            </span>
-            I accept the terms and conditions of the&nbsp;<a
-              href=""
-              class="privacy-link"
-              >Privacy Policy</a
-            >
-          </label>
-        </div>
-        <button type="submit" class="modal-submit-btn">Send</button>
-      </form>
+
+          <div class="modal-field-comment">
+            <label for="user-comment" class="modal-label">Comment</label>
+            <textarea
+              name="user-comment"
+              id="user-comment"
+              class="modal-textarea"
+              placeholder="Text input"
+            ></textarea>
+          </div>
+          <div class="modal-check-container">
+            <input
+              type="checkbox"
+              id="user-privacy"
+              name="user-privacy"
+              value="true"
+              class="modal-check visually-hidden"
+            />
+            <label for="user-privacy" class="modal-check-text">
+              <span class="custom-checkbox">
+                <svg class="custom-check-icon" width="10" height="8">
+                  <use href="./images/icons.svg#icon-check"></use>
+                </svg>
+              </span>
+              I accept the terms and conditions of the&nbsp;<a
+                href=""
+                class="privacy-link"
+                >Privacy Policy</a
+              >
+            </label>
+          </div>
+          <button type="submit" class="modal-submit-btn">Send</button>
+        </form>
       </div>
     </div>
     <script src="./js/modal.js"></script>

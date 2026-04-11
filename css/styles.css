@@ -530,7 +530,14 @@ img {
   box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
   /* легка тінь, як у макеті */
   filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.15));
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
+
+.footer-input:focus {
+  border-color: #31d0aa;
+  outline: none;
+}
+
 .footer-subscribe-btn {
   display: flex;
   align-items: center;
@@ -583,7 +590,7 @@ img {
 /* ховер для кнопки футера */
 .footer-subscribe-btn:hover,
 .footer-subscribe-btn:focus {
-  background-color: #404bbf;
+  background-color: #31d0aa;
 }
 
 /* --- MODAL (BACKDROP) --- */
@@ -671,6 +678,20 @@ img {
   transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+.modal-close-icon {
+  fill: #2e2f42;
+  transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal-close-btn:hover .modal-close-icon,
+.modal-close-btn:focus .modal-close-icon {
+  fill: #ffffff;
+}
+
+.modal-field-comment {
+  margin-bottom: 16px;
+}
+
 .modal-textarea {
   width: 100%;
   height: 120px;
@@ -719,6 +740,7 @@ img {
   border-radius: 4px;
   font-weight: 500;
   cursor: pointer;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 
   /* Плавна зміна кольору */
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
